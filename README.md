@@ -13,8 +13,6 @@
 | `Student_project/heroes_student_task/libs` | Библиотека `heroes_task_lib-1.0-SNAPSHOT.jar`: интерфейсы и классы `Army`, `Unit`, `Program`, `Edge` |
 | `Student_project/heroes_student_task/out/artifacts/heroes_student_task_jar` | Собранный JAR решения |
 
-Поставленный учебный проект имеет структуру IntelliJ IDEA, а не Gradle-структуру. Ниже приведены команды сборки стандартными инструментами JDK; настройка внешнего Gradle или Maven не требуется.
-
 ## Реализованные алгоритмы
 
 ### 1. Генерация армии — `GeneratePresetImpl`
